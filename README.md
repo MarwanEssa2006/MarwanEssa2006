@@ -1,7 +1,6 @@
-<h1 align="center">Hi 👋, I'm Marwan Essa</h1>
-<h3 align="center">Data Analytics Expert | Full-Stack Tech Stack | SQL & Python Specialist</h3>
+<h1 align="left">👨‍💻 Marwan Essa | Data Analyst & Full-Stack Developer</h1>
 
-<p align="center">
+<p align="left">
   <b>"I don't just build applications; I extract the stories hidden within their data."</b>
 </p>
 
